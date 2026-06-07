@@ -18,9 +18,9 @@
     "./components/QrScanner": "./src/components/QrScanner.tsx"
   },
   "peerDependencies": {
-    "react": "^19",
-    "react-dom": "^19",
-    "react-router-dom": "^7"
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-router-dom": "^7.17.0"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.105.4",
